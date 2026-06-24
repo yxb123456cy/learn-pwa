@@ -47,6 +47,15 @@ importers:
         specifier: ^19.2.6
         version: 19.2.7(react@19.2.7)
 
+  apps/offline-notepad:
+    dependencies:
+      idb-keyval:
+        specifier: ^6.2.5
+        version: 6.2.5
+      vite:
+        specifier: ^8.1.0
+        version: 8.1.0(@types/node@24.13.2)
+
   apps/pwa-quickstart-demo:
     dependencies:
       vite:
@@ -656,6 +665,9 @@ packages:
 
   html-void-elements@3.0.0:
     resolution: {integrity: sha512-bEqo66MRXsUGxWHV5IP0PUiAWwoEjba4VCzg0LjFJBpchPaTfyfCKTG6bc5F8ucKec3q5y6qOdGyYTSBEvhCrg==}
+
+  idb-keyval@6.2.5:
+    resolution: {integrity: sha512-eKQkTnS0relYsSOYomx8ozIbmdsQCKUdhyuIaQ2DZgKuaxtyQQMkyD/wlnQN32pO3yutN1b1L8uqwcDKaJd7/Q==}
 
   inline-style-parser@0.2.7:
     resolution: {integrity: sha512-Nb2ctOyNR8DqQoR0OwRG95uNWIC0C1lCgf5Naz5H6Ji72KZ8OcFZLz2P5sNgwlyoJ8Yif11oMuYs5pBQa86csA==}
@@ -1944,6 +1956,8 @@ snapshots:
   hookable@6.1.1: {}
 
   html-void-elements@3.0.0: {}
+
+  idb-keyval@6.2.5: {}
 
   inline-style-parser@0.2.7: {}
 

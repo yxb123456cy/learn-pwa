@@ -1,0 +1,20 @@
+{
+  "name": "Offline Notepad",
+  "appid": "com.example.offline-notepad",
+  "short_name": "Notepad",
+  "description": "一个离线记事本应用",
+  "versionCode": "1",
+  "versionName": "1.0.0",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4a90e2",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
