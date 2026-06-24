@@ -43,7 +43,27 @@
           └─▶ Lighthouse 审计 (性能调优与 100 分 PWA 达成)
                   │
                   ▼
-          [ 🚀 Milestone 4: 在 apps/docs 中沉淀一套生产级的 PWA 解决方案文档 ]
+          [ 🚀 Milestone 4: 集成前置能力与工程化最佳实践的综合性应用 (apps/advanced-pwa-app) ]
+
+
+      Phase 5: 现代技术栈与 AI 融合 (Modern Tech Stack & AI) 🤖
+          │
+          ├─▶ Vite 8 + Vite-Plugin-PWA (现代构建工具与 PWA 插件)
+          ├─▶ React 19 + React Compiler + React Router + Jotai + Ant Design v6 (最新前沿框架)
+          └─▶ Vercel AI SDK + QWen Image API (接入 AI 文生图能力)
+                  │
+                  ▼
+          [ 🚀 Milestone 5: PWA AI 文生图简单应用 (apps/ai-image-generator) ]
+
+
+      Phase 6: 沉淀与部署 (Documentation & Deployment) 🌍
+          │
+          ├─▶ Rspress 站点搭建 (构建结构化知识库)
+          ├─▶ PWA 学习沉淀 (梳理与输出全链路开发经验)
+          └─▶ 自动化部署 (Vercel、Cloudflare 部署实践)
+                  │
+                  ▼
+          [ 🚀 Milestone 6: PWA 知识库文档站点 (apps/docs) ]
 ```
 
 ## 执行建议
