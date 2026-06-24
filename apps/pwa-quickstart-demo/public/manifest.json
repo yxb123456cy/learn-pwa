@@ -1,0 +1,20 @@
+{
+    "name": "PWA 快速入门演示",
+    "appid": "pwa-kkk001",
+    "versionCode": "vdemo-01",
+    "versionName": "vdemo",
+    "short_name": "PWA Demo",
+    "description": "用于学习 PWA 核心概念的第一个基础应用，展示 Manifest 和 Service Worker 的基础能力。",
+    "start_url": "/?source=pwa",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#317EFB",
+    "icons": [
+        {
+            "src": "icon.svg",
+            "sizes": "192x192 512x512",
+            "type": "image/svg+xml",
+            "purpose": "any maskable"
+        }
+    ]
+}
